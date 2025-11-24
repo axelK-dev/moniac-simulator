@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MONIAC Simulator Game v1.1
 ![Terminal Model](/images/terminal_model.png)
 *A satirical strategy game of myth, markets, and modern absurdity.*
@@ -79,3 +80,6 @@ See CONTRIBUTING.md for guidelines on adding new scenarios, improving logic, or 
 ---
 
 ## License
+=======
+# project-template
+>>>>>>> 3ff9810c1b204a0f4a582d840fe61acbab75e7d8
