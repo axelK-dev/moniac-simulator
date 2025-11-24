@@ -1,5 +1,6 @@
 # MONIAC Simulator Game v2.0 – Techno-Lodge Edition
 ![Terminal Model](/images/terminal_model.png)
+
 *A satirical strategy game of myth, markets, and modern absurdity – now reimagined as an immersive learning module.*
 
 Inspired by the original MONIAC Phillips Hydraulic Computer, this game blends **economic theory**, **interactive storytelling**, and **decision-making**. Your mission: stabilize a ruptured economy using **Streamlit-powered UI**, myth cards, and systemic logic.
