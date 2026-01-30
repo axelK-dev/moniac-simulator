@@ -7,13 +7,13 @@ Inspired by the original MONIAC Phillips Hydraulic Computer, this game blends **
 
 ---
 
-## Game Overview
+## 🎮 Game Overview
 Baron V. manipulates markets from his zeppelin. Apprentices flood the streets. The economy has ruptured.  
-You have **a mission**. Redistribute the pie. Stabilize the system.
+You have **unlimited time**. Redistribute the pie. Stabilize the system.
 
 ---
 ![Baron Concept](/images/BaronV.png)
-## Features (Current Version)
+## ✅ Features (Current Version)
 - **Immersive Streamlit Interface**  
   - Glassmorphism panels, mood-based coloring, and responsive layout.
   - Animated intro and cinematic finish screens using Lottie.
@@ -29,7 +29,7 @@ You have **a mission**. Redistribute the pie. Stabilize the system.
 ![Myth Model](/images/myth_model.png)
 ---
 
-## Getting Started
+## 🚀 Getting Started
 ### CLI Version
 1. Ensure **Python 3** is installed.
 2. Clone this repository:
@@ -53,7 +53,7 @@ Enjoy animations, charts, and interactive panels in your browser.
 
 ---
 
-## Commands (CLI)
+## 🛠 Commands (CLI)
 - `adjust [VAR] [AMT]` → Modify economy variables.
 - `status` → View current economy status.
 - `myth` → Draw a myth card.
@@ -63,7 +63,7 @@ Enjoy animations, charts, and interactive panels in your browser.
 ![Oscillation Model](/images/oscillation_model.png)
 ---
 
-## Why This Module Stands Out
+## 🌟 Why This Module Stands Out
 - **Educational Twist:** Inspired by historical economic models, reimagined as interactive fiction.
 - **Gamified Learning:** Teaches resource allocation and systemic thinking.
 - **Replayability:** Randomized scenarios and myth cards keep sessions fresh.
@@ -71,7 +71,7 @@ Enjoy animations, charts, and interactive panels in your browser.
 
 ---
 
-## Future Enhancements
+## 📈 Future Enhancements
 - **Live Economic Data Integration** via APIs for real-time metrics.
 - **Visual Dashboard** with animated charts and predictive analytics.
 - **Multiplayer Mode** for collaborative stabilization.
@@ -80,7 +80,7 @@ Enjoy animations, charts, and interactive panels in your browser.
 
 ---
 
-## Contribute
+## 🏆 Contribute
 See CONTRIBUTING.md for guidelines on adding scenarios, improving logic, or enhancing visuals.
 
 ![Hydraulic Model](/images/hydraulic_model.png)
