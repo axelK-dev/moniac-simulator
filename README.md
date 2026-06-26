@@ -1,4 +1,4 @@
-# MONIAC Simulator Game v2.0 – Techno-Lodge Edition
+# MONIAC Simulator Game v2.0
 ![Terminal Model](/images/terminal_model.png)
 
 *A satirical strategy game of myth, markets, and modern absurdity – now reimagined as an immersive learning module.*
@@ -7,13 +7,19 @@ Inspired by the original MONIAC Phillips Hydraulic Computer, this game blends **
 
 ---
 
-## 🎮 Game Overview
-Baron V. manipulates markets from his zeppelin. Apprentices flood the streets. The economy has ruptured.  
-You have **unlimited time**. Redistribute the pie. Stabilize the system.
+## Game Overview
+
+Baron V. manipulates markets from his zeppelin.
+Apprentices flood the streets.
+The economy has ruptured.
+Redistribute the pie.
+Stabilize the system.
 
 ---
 ![Baron Concept](/images/BaronV.png)
-## ✅ Features (Current Version)
+
+## Features (Current Version)
+
 - **Immersive Streamlit Interface**  
   - Glassmorphism panels, mood-based coloring, and responsive layout.
   - Animated intro and cinematic finish screens using Lottie.
@@ -27,33 +33,31 @@ You have **unlimited time**. Redistribute the pie. Stabilize the system.
   - Turn counter, action limits, and motivational feedback.
 
 ![Myth Model](/images/myth_model.png)
+
 ---
 
-## 🚀 Getting Started
+## Getting Started
+
 ### CLI Version
+
 1. Ensure **Python 3** is installed.
 2. Clone this repository:
-   ```bash
 git clone https://github.com/axelK-dev/moniac-simulator.git
-```
 3. Navigate to the game directory:
-   ```bash
 cd moniac-simulator
-```
 4. Run the game:
-   ```bash
 python main.py
-```
 
 ### Streamlit Version
-```bash
+
 streamlit run app.py
-```
+
 Enjoy animations, charts, and interactive panels in your browser.
 
 ---
 
-## 🛠 Commands (CLI)
+### Commands (CLI)
+
 - `adjust [VAR] [AMT]` → Modify economy variables.
 - `status` → View current economy status.
 - `myth` → Draw a myth card.
@@ -61,9 +65,11 @@ Enjoy animations, charts, and interactive panels in your browser.
 - `quit` → Exit immediately.
 
 ![Oscillation Model](/images/oscillation_model.png)
+
 ---
 
-## 🌟 Why This Module Stands Out
+### What makes this Module stand out
+
 - **Educational Twist:** Inspired by historical economic models, reimagined as interactive fiction.
 - **Gamified Learning:** Teaches resource allocation and systemic thinking.
 - **Replayability:** Randomized scenarios and myth cards keep sessions fresh.
@@ -71,7 +77,8 @@ Enjoy animations, charts, and interactive panels in your browser.
 
 ---
 
-## 📈 Future Enhancements
+### Future Enhancements
+
 - **Live Economic Data Integration** via APIs for real-time metrics.
 - **Visual Dashboard** with animated charts and predictive analytics.
 - **Multiplayer Mode** for collaborative stabilization.
@@ -80,11 +87,13 @@ Enjoy animations, charts, and interactive panels in your browser.
 
 ---
 
-## 🏆 Contribute
+#### Contribute
+
 See CONTRIBUTING.md for guidelines on adding scenarios, improving logic, or enhancing visuals.
 
 ![Hydraulic Model](/images/hydraulic_model.png)
 ---
 
-## License
-MIT License – Free to learn, remix, and share.
+#### License
+
+MIT License – © 2025 axelK-dev
